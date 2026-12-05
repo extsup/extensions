@@ -137,13 +137,13 @@
         "name": "Voratoon Beta",
         "packageName": "eu.kanade.tachiyomi.extension.id.voratoonbeta",
         "resources": {
-          "apkUrl": "https://github.com/extsup/extensions/releases/download/77f6c7a/tachiyomi-id.voratoonbeta-v1.4.4.apk",
+          "apkUrl": "https://github.com/extsup/extensions/releases/download/cacdc8e/tachiyomi-id.voratoonbeta-v1.4.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/extsup/extensions@repo/icon/eu.kanade.tachiyomi.extension.id.voratoonbeta.png",
-          "jarUrl": "https://github.com/extsup/extensions/releases/download/77f6c7a/tachiyomi-id.voratoonbeta-v1.4.4.jar"
+          "jarUrl": "https://github.com/extsup/extensions/releases/download/cacdc8e/tachiyomi-id.voratoonbeta-v1.4.5.jar"
         },
         "extensionLib": "1.4",
-        "versionCode": "4",
-        "versionName": "1.4.4",
+        "versionCode": "5",
+        "versionName": "1.4.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
