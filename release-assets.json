@@ -61,12 +61,12 @@
   },
   "eu.kanade.tachiyomi.extension.id.voratoonbeta": {
     "apk": {
-      "name": "tachiyomi-id.voratoonbeta-v1.4.1.apk",
-      "sha256": "998fcb3ef41390ba70c17189ec6201bbea0fb4da95f2f8aa70f31ee1a1040603"
+      "name": "tachiyomi-id.voratoonbeta-v1.4.2.apk",
+      "sha256": "84cf05863b4aad1b127c5fe121a874e4a93011d96400dcab3dfd3f911d903c63"
     },
     "jar": {
-      "name": "tachiyomi-id.voratoonbeta-v1.4.1.jar",
-      "sha256": "21c0120212714383c746896b9085d145a83d3db4f6ddf6c197e8fd34bd0840cc"
+      "name": "tachiyomi-id.voratoonbeta-v1.4.2.jar",
+      "sha256": "97723043d4431d199e93a33beca0f97c7a82b7531e9570dbf23827049beda063"
     }
   }
 }
