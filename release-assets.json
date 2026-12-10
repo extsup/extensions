@@ -42,11 +42,11 @@
   "eu.kanade.tachiyomi.extension.id.shinigamibeta": {
     "apk": {
       "name": "tachiyomi-id.shinigamibeta-v1.4.4.apk",
-      "sha256": "14d06abf2f716a135578a0ce98ae533dc0363b1679a5a052b134c562ca34e608"
+      "sha256": "80778b062d58c130b9ab48cf687ac89eaca44f08607f5d655f91ec1c49670d8a"
     },
     "jar": {
       "name": "tachiyomi-id.shinigamibeta-v1.4.4.jar",
-      "sha256": "7987305e63fcffec17658da1ffbacbadff859752f2864a510857724d3f1fca9f"
+      "sha256": "6029d7730dac7349e5334bba7ebb38a7e4924d405cac8d897d18cfcac30dc475"
     }
   },
   "eu.kanade.tachiyomi.extension.id.soulscansbeta": {
