@@ -41,12 +41,12 @@
   },
   "eu.kanade.tachiyomi.extension.id.natsubeta": {
     "apk": {
-      "name": "tachiyomi-id.natsubeta-v1.4.1.apk",
-      "sha256": "da32f858f7903e170afef6be4502cc70684f625bd264fb0c3f4c71ad8b69aad5"
+      "name": "tachiyomi-id.natsubeta-v1.4.2.apk",
+      "sha256": "1548cfb58400e9e932c0b2f6fd45b6c1f59adb728b5a4ea89e23e4b731f59dc4"
     },
     "jar": {
-      "name": "tachiyomi-id.natsubeta-v1.4.1.jar",
-      "sha256": "4e4a40da9a6e7def7759eb57e4143c9f276ac305f25e259c48976518818a903d"
+      "name": "tachiyomi-id.natsubeta-v1.4.2.jar",
+      "sha256": "4897a0652ca41d13e6e8d841c1f02477864d11fc43468a8cfebdd7581b2264b6"
     }
   },
   "eu.kanade.tachiyomi.extension.id.shinigamibeta": {
