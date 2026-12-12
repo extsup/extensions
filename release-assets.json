@@ -1,12 +1,12 @@
 {
   "eu.kanade.tachiyomi.extension.id.ikirubeta": {
     "apk": {
-      "name": "tachiyomi-id.ikirubeta-v1.4.2.apk",
-      "sha256": "ee86a13cebb8c6d0c20cbdd3a5248c0aef72808bd30365d151d62c39c0f623b7"
+      "name": "tachiyomi-id.ikirubeta-v1.4.3.apk",
+      "sha256": "77c415547e5505bb84ce84e1825f74f5fe62463543b2a5e6418bc70c3a830c01"
     },
     "jar": {
-      "name": "tachiyomi-id.ikirubeta-v1.4.2.jar",
-      "sha256": "49eecfb9f7bb402a2f4a41b8f037338e0f212040a285f50e4e053bcba8e34e2c"
+      "name": "tachiyomi-id.ikirubeta-v1.4.3.jar",
+      "sha256": "f7c2e7fe3d908e00841e61b6953ad689d69184c255b2550b02362fdc22febb87"
     }
   },
   "eu.kanade.tachiyomi.extension.id.kiryuubeta": {
