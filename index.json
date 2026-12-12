@@ -92,6 +92,27 @@
         ]
       },
       {
+        "name": "Natsu Beta",
+        "packageName": "eu.kanade.tachiyomi.extension.id.natsubeta",
+        "resources": {
+          "apkUrl": "https://github.com/extsup/extensions/releases/download/08300f7/tachiyomi-id.natsubeta-v1.4.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/extsup/extensions@repo/icon/eu.kanade.tachiyomi.extension.id.natsubeta.png",
+          "jarUrl": "https://github.com/extsup/extensions/releases/download/08300f7/tachiyomi-id.natsubeta-v1.4.1.jar"
+        },
+        "extensionLib": "1.4",
+        "versionCode": "1",
+        "versionName": "1.4.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8015411474953801770",
+            "name": "Natsu Beta",
+            "language": "id",
+            "homeUrl": "https://natsu.one"
+          }
+        ]
+      },
+      {
         "name": "Shinigami Beta",
         "packageName": "eu.kanade.tachiyomi.extension.id.shinigamibeta",
         "resources": {
