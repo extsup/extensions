@@ -95,9 +95,9 @@
         "name": "Natsu Beta",
         "packageName": "eu.kanade.tachiyomi.extension.id.natsubeta",
         "resources": {
-          "apkUrl": "https://github.com/extsup/extensions/releases/download/13d4fed/tachiyomi-id.natsubeta-v1.4.2.apk",
+          "apkUrl": "https://github.com/extsup/extensions/releases/download/0e41e21/tachiyomi-id.natsubeta-v1.4.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/extsup/extensions@repo/icon/eu.kanade.tachiyomi.extension.id.natsubeta.png",
-          "jarUrl": "https://github.com/extsup/extensions/releases/download/13d4fed/tachiyomi-id.natsubeta-v1.4.2.jar"
+          "jarUrl": "https://github.com/extsup/extensions/releases/download/0e41e21/tachiyomi-id.natsubeta-v1.4.2.jar"
         },
         "extensionLib": "1.4",
         "versionCode": "2",
