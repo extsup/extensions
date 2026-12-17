@@ -2,81 +2,81 @@
   "eu.kanade.tachiyomi.extension.id.ikirubeta": {
     "apk": {
       "name": "tachiyomi-id.ikirubeta-v1.4.3.apk",
-      "sha256": "77c415547e5505bb84ce84e1825f74f5fe62463543b2a5e6418bc70c3a830c01"
+      "sha256": "20e7bb9dd1dac1bec01cf61ed3cc7577055407822f09757524785052cc0c0c90"
     },
     "jar": {
       "name": "tachiyomi-id.ikirubeta-v1.4.3.jar",
-      "sha256": "f7c2e7fe3d908e00841e61b6953ad689d69184c255b2550b02362fdc22febb87"
+      "sha256": "ab55691e6298480b17a16ec20ee4f099714ac093e5e0e336fda4f05306b8ea22"
     }
   },
   "eu.kanade.tachiyomi.extension.id.kiryuubeta": {
     "apk": {
       "name": "tachiyomi-id.kiryuubeta-v1.4.6.apk",
-      "sha256": "e4630a5159df7b7367f88e5c2069c67c8f4618eb84c424980bfb893863ac38f2"
+      "sha256": "d49905ae0f522825b4d3c7e85df09a208506ee70ef20a2a31ac594cc80dfa000"
     },
     "jar": {
       "name": "tachiyomi-id.kiryuubeta-v1.4.6.jar",
-      "sha256": "e049444ff8a5ae0417d8c15eb0013f59c6fc7ea0a33716feaeb6de586f034964"
+      "sha256": "a5d13570509407bd55561a168c6b52dc20297c5d6453414e4f6f916484179f3b"
     }
   },
   "eu.kanade.tachiyomi.extension.id.komikavbeta": {
     "apk": {
       "name": "tachiyomi-id.komikavbeta-v1.4.1.apk",
-      "sha256": "b47d9ed8a795f327af18c47404785f1aef1dd3a8ecbfc8644452a458e28c8962"
+      "sha256": "62df7d1016bc22070dbabe71508b08912f81317de3fcb24bac27632c1c11cc6c"
     },
     "jar": {
       "name": "tachiyomi-id.komikavbeta-v1.4.1.jar",
-      "sha256": "d289da4666daa30047156c111fa74a9d9d66453aaf97fb73b7339df9b9004dc5"
+      "sha256": "583d610335f7bb6ef0ea6edd82aef44b2e26fe6aa3d417e855cd3ecd1d679a4a"
     }
   },
   "eu.kanade.tachiyomi.extension.id.mgkomikwebbeta": {
     "apk": {
       "name": "tachiyomi-id.mgkomikwebbeta-v1.4.1.apk",
-      "sha256": "a34e65a1917548efbed3495db6922d7d9026a3837ef6111b3fa1c364cc72982c"
+      "sha256": "cb07d851a5a044f172774fcef65aa1813bffe14d09c152dd4ecf797cce1eb6ee"
     },
     "jar": {
       "name": "tachiyomi-id.mgkomikwebbeta-v1.4.1.jar",
-      "sha256": "4f6573192fea5b88a9e13df7d12828b0d313716315d9cfa5f7c36ac83d527a1e"
+      "sha256": "d6e13e960c4bbf7626859b6a9bab989545b79e5837ea3ddd7edfe3274723ae39"
     }
   },
   "eu.kanade.tachiyomi.extension.id.natsubeta": {
     "apk": {
       "name": "tachiyomi-id.natsubeta-v1.4.2.apk",
-      "sha256": "44f8f7f044d4585d00d3144b85c2f94ec5847f6e0d37630e01fb7acf3d21637b"
+      "sha256": "e1f1743482588a8bd3f380ead1c9bb16a3a3a6c97806d74b1100b915da4cb506"
     },
     "jar": {
       "name": "tachiyomi-id.natsubeta-v1.4.2.jar",
-      "sha256": "63c6e096fc02a0dd80a8f4a1c163e5a7df334594971d5dfff7da5aa71b8c0698"
+      "sha256": "a0966795a541c5d205626209feb713193a147184ee1a2280417ef00db7e84ad0"
     }
   },
   "eu.kanade.tachiyomi.extension.id.shinigamibeta": {
     "apk": {
       "name": "tachiyomi-id.shinigamibeta-v1.4.6.apk",
-      "sha256": "b1798b584c425f15af21039660f0269be7ee43d28644e8d2aebe65e019b233f4"
+      "sha256": "cde7fb95a158444b90856465df6184c5c2069d536b5c05a254a5ab958a93a30c"
     },
     "jar": {
       "name": "tachiyomi-id.shinigamibeta-v1.4.6.jar",
-      "sha256": "c9ed99c86f1238d6769471b6fb39ebab2a949fd91593bfbb6054c7d872722644"
+      "sha256": "4e86acdfd8a1fb64bc0f11f17ee52ce4713f622d6db106d90797c282999969eb"
     }
   },
   "eu.kanade.tachiyomi.extension.id.soulscansbeta": {
     "apk": {
       "name": "tachiyomi-id.soulscansbeta-v1.4.1.apk",
-      "sha256": "8eb4a5fb992a01212e307987a1f5538682587e90c0ee874a4839d0e22e022bfb"
+      "sha256": "5b5498603799091e817b2013ac701e894e35228595adf0c7ac97f169127f04ce"
     },
     "jar": {
       "name": "tachiyomi-id.soulscansbeta-v1.4.1.jar",
-      "sha256": "9509ab1a4dbcd29dcdbcb63b720d1fdce6193c363d8d324717c8e3e9367a3bec"
+      "sha256": "8d1178ceeb2aba22c5e22beff9ea831c3cb59cf0dacd7950a5a4a0b50efbcbf2"
     }
   },
   "eu.kanade.tachiyomi.extension.id.voratoonbeta": {
     "apk": {
       "name": "tachiyomi-id.voratoonbeta-v1.4.6.apk",
-      "sha256": "97aa318d115f655b35cfa2742e7d5c404c79ff5006158444a4fa4cc23744a3aa"
+      "sha256": "9427e23f870e6ee296ad35bf2b9697d7652ae6513f41d720184e269541eec687"
     },
     "jar": {
       "name": "tachiyomi-id.voratoonbeta-v1.4.6.jar",
-      "sha256": "c08d07ec099531efc799adf763e34450ced8b025def20f708080551e7b475edd"
+      "sha256": "239346d3401f72df714234d0180be403861850915eda56fb024d5b0e91a6cdf4"
     }
   }
 }
