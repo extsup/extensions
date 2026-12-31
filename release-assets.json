@@ -1,4 +1,14 @@
 {
+  "eu.kanade.tachiyomi.extension.id.Luvyaa": {
+    "apk": {
+      "name": "tachiyomi-id.Luvyaa-v1.4.6.apk",
+      "sha256": "aa248c71b1cb0d5ee4bb73392985e2f06254e98cdf96e8e6b843cc48ead63a61"
+    },
+    "jar": {
+      "name": "tachiyomi-id.Luvyaa-v1.4.6.jar",
+      "sha256": "a1373ed2662fa01fcb615994fd04af5fd7da504a1c08b150dc3f92689c98c265"
+    }
+  },
   "eu.kanade.tachiyomi.extension.id.ikirubeta": {
     "apk": {
       "name": "tachiyomi-id.ikirubeta-v1.4.3.apk",
