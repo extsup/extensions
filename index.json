@@ -8,27 +8,6 @@
   "extensionList": {
     "extensions": [
       {
-        "name": "Luvyaa",
-        "packageName": "eu.kanade.tachiyomi.extension.id.Luvyaa",
-        "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/extsup/extensions@repo/apk/tachiyomi-id.Luvyaa-v1.4.6.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/extsup/extensions@repo/icon/eu.kanade.tachiyomi.extension.id.Luvyaa.png",
-          "jarUrl": "https://raw.githubusercontent.com/extsup/extensions/repo/jar/tachiyomi-id.Luvyaa-v1.4.6.jar"
-        },
-        "extensionLib": "1.4",
-        "versionCode": "6",
-        "versionName": "1.4.6",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "1316015886884953118",
-            "name": "Luvyaa",
-            "language": "id",
-            "homeUrl": "https://v7.luvyaa.co"
-          }
-        ]
-      },
-      {
         "name": "Ikiru Beta",
         "packageName": "eu.kanade.tachiyomi.extension.id.ikirubeta",
         "resources": {
