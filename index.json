@@ -116,20 +116,20 @@
         "name": "Shinigami Beta",
         "packageName": "eu.kanade.tachiyomi.extension.id.shinigamibeta",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/extsup/extensions/repo/apk/tachiyomi-id.shinigamibeta-v1.4.6.apk",
+          "apkUrl": "https://raw.githubusercontent.com/extsup/extensions/repo/apk/tachiyomi-id.shinigamibeta-v1.4.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/extsup/extensions@repo/icon/eu.kanade.tachiyomi.extension.id.shinigamibeta.png",
-          "jarUrl": "https://raw.githubusercontent.com/extsup/extensions/repo/jar/tachiyomi-id.shinigamibeta-v1.4.6.jar"
+          "jarUrl": "https://raw.githubusercontent.com/extsup/extensions/repo/jar/tachiyomi-id.shinigamibeta-v1.4.7.jar"
         },
         "extensionLib": "1.4",
-        "versionCode": "6",
-        "versionName": "1.4.6",
+        "versionCode": "7",
+        "versionName": "1.4.7",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "1089581862675733054",
             "name": "Shinigami Beta",
             "language": "id",
-            "homeUrl": "https://s1.shinigami.mx"
+            "homeUrl": "https://s2.shinigami.mx"
           }
         ]
       },
