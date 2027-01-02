@@ -8937,13 +8937,13 @@
         "name": "CosmicScans",
         "packageName": "eu.kanade.tachiyomi.extension.id.cosmicscansid",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/extsup/extensions@ori/apk/tachiyomi-id.cosmicscansid-v1.4.56.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/extsup/extensions@ori/apk/tachiyomi-id.cosmicscansid-v1.4.57.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/extsup/extensions@ori/icon/eu.kanade.tachiyomi.extension.id.cosmicscansid.png",
-          "jarUrl": "https://raw.githubusercontent.com/extsup/extensions/ori/jar/tachiyomi-id.cosmicscansid-v1.4.56.jar"
+          "jarUrl": "https://raw.githubusercontent.com/extsup/extensions/ori/jar/tachiyomi-id.cosmicscansid-v1.4.57.jar"
         },
         "extensionLib": "1.4",
-        "versionCode": "56",
-        "versionName": "1.4.56",
+        "versionCode": "57",
+        "versionName": "1.4.57",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
