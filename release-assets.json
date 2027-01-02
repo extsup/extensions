@@ -4231,12 +4231,12 @@
   },
   "eu.kanade.tachiyomi.extension.id.cosmicscansid": {
     "apk": {
-      "name": "tachiyomi-id.cosmicscansid-v1.4.57.apk",
-      "sha256": "d62fa349ac039ffaa636cf4c8e23f338d135d88dcdbe17fa412a31e7b6628da7"
+      "name": "tachiyomi-id.cosmicscansid-v1.4.58.apk",
+      "sha256": "174b6252157b0e8fd4bad26ded5b51f41553484c5ce59c4e6b9a56e50ea1cfc9"
     },
     "jar": {
-      "name": "tachiyomi-id.cosmicscansid-v1.4.57.jar",
-      "sha256": "a5eb181ebf0b6962fe81547bf44460ce152e4ad58d975590517df7774391362d"
+      "name": "tachiyomi-id.cosmicscansid-v1.4.58.jar",
+      "sha256": "80d781f0610015222ab4a2c8a451773d3393baeffc4ff8b000a17568077756c8"
     }
   },
   "eu.kanade.tachiyomi.extension.id.crotpedia": {
