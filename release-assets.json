@@ -4232,11 +4232,11 @@
   "eu.kanade.tachiyomi.extension.id.cosmicscansid": {
     "apk": {
       "name": "tachiyomi-id.cosmicscansid-v1.4.59.apk",
-      "sha256": "2d59d71eb7810d3853a84e0ce0c03ec16ab646bf0f73546cbd6a896659786d5e"
+      "sha256": "25f0f36cf6bddef0c3c7e8bdcb9011121572a114b9340918e3d66ebb3b15e74c"
     },
     "jar": {
       "name": "tachiyomi-id.cosmicscansid-v1.4.59.jar",
-      "sha256": "c6ebb6445152bdb9844170be5a5a6b08d277e309972613bb90aed0ed24553bd6"
+      "sha256": "ad963afbeb627788afb37fa1537257e7a354f778d3113f740474d07f5e794b4e"
     }
   },
   "eu.kanade.tachiyomi.extension.id.crotpedia": {
